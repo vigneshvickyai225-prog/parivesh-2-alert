@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-08T22:48:41.238144+00:00",
+  "generated_at": "2026-12-09T22:39:09.617121+00:00",
   "target": "https://parivesh.nic.in/#/ec",
   "js_bundles": [
     {
-      "url": "https://parivesh.nic.in/static/js/main.348c6015.js",
-      "bytes": 2302479
+      "url": "https://parivesh.nic.in/static/js/main.4490e603.js",
+      "bytes": 2318592
     },
     {
       "url": "https://parivesh.nic.in/assests/js/jquery.min.js",
@@ -72,17 +72,12 @@
       "status": 200,
       "content_type": "text/css; charset=utf-8"
     },
-    "https://parivesh.nic.in/assests/css/slick.css": {
-      "method": "GET",
-      "status": 200,
-      "content_type": "text/css"
-    },
     "https://parivesh.nic.in/assests/css/bootstrap.min.css": {
       "method": "GET",
       "status": 200,
       "content_type": "text/css"
     },
-    "https://parivesh.nic.in/assests/css/custom.css": {
+    "https://parivesh.nic.in/assests/css/slick.css": {
       "method": "GET",
       "status": 200,
       "content_type": "text/css"
@@ -92,22 +87,22 @@
       "status": 200,
       "content_type": "text/css"
     },
-    "https://parivesh.nic.in/static/css/main.efca7fec.css": {
+    "https://parivesh.nic.in/assests/css/custom.css": {
       "method": "GET",
       "status": 200,
       "content_type": "text/css"
     },
-    "https://parivesh.nic.in/assests/js/custom.js": {
+    "https://parivesh.nic.in/static/css/main.2de3e634.css": {
       "method": "GET",
       "status": 200,
-      "content_type": "application/javascript"
+      "content_type": "text/css"
     },
     "https://parivesh.nic.in/assests/js/jquery-migrate.min.js": {
       "method": "GET",
       "status": 200,
       "content_type": "application/javascript"
     },
-    "https://parivesh.nic.in/assests/js/slick.min.js": {
+    "https://parivesh.nic.in/assests/js/custom.js": {
       "method": "GET",
       "status": 200,
       "content_type": "application/javascript"
@@ -117,42 +112,52 @@
       "status": 200,
       "content_type": "application/javascript"
     },
+    "https://parivesh.nic.in/assests/js/slick.min.js": {
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/javascript"
+    },
     "https://parivesh.nic.in/assests/js/jquery.min.js": {
       "method": "GET",
       "status": 200,
       "content_type": "application/javascript"
     },
-    "https://parivesh.nic.in/static/js/main.348c6015.js": {
+    "https://parivesh.nic.in/static/js/main.4490e603.js": {
       "method": "GET",
       "status": 200,
       "content_type": "application/javascript"
-    },
-    "https://fonts.gstatic.com/s/lora/v37/0QI6MX1D_JOuGQbT0gvTJPa787zAvCJG.ttf": {
-      "method": "GET",
-      "status": 200,
-      "content_type": "font/ttf"
     },
     "https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.2/font/fonts/bootstrap-icons.woff2?24e3eb84d0bcaf83d77f904c78ac1f47": {
       "method": "GET",
       "status": 200,
       "content_type": "font/woff2"
     },
-    "https://parivesh.nic.in/assests/img/visitor.png": {
+    "https://fonts.gstatic.com/s/lora/v37/0QI6MX1D_JOuGQbT0gvTJPa787zAvCJG.ttf": {
       "method": "GET",
       "status": 200,
-      "content_type": "image/png"
-    },
-    "https://parivesh.nic.in/assests/img/parivesh-slider.png": {
-      "method": "GET",
-      "status": 200,
-      "content_type": "image/png"
+      "content_type": "font/ttf"
     },
     "https://parivesh.nic.in/assests/img/servicebg.png": {
       "method": "GET",
       "status": 200,
       "content_type": "image/png"
     },
+    "https://parivesh.nic.in/assests/img/ecbg.png": {
+      "method": "GET",
+      "status": 200,
+      "content_type": "image/png"
+    },
+    "https://parivesh.nic.in/assests/img/visitor.png": {
+      "method": "GET",
+      "status": 200,
+      "content_type": "image/png"
+    },
     "https://parivesh.nic.in/assests/img/qrcode.png": {
+      "method": "GET",
+      "status": 200,
+      "content_type": "image/png"
+    },
+    "https://parivesh.nic.in/assests/img/parivesh-slider.png": {
       "method": "GET",
       "status": 200,
       "content_type": "image/png"
@@ -167,11 +172,6 @@
       "status": 200,
       "content_type": "image/png"
     },
-    "https://parivesh.nic.in/assests/img/ecbg.png": {
-      "method": "GET",
-      "status": 200,
-      "content_type": "image/png"
-    },
     "https://parivesh.nic.in/parivesh_api/visitor/list": {
       "method": "POST",
       "status": 200,
@@ -181,6 +181,11 @@
       "method": "GET",
       "status": 200,
       "content_type": "application/json"
+    },
+    "https://parivesh.nic.in/assests/img/logo-f.png": {
+      "method": "GET",
+      "status": 200,
+      "content_type": "image/png"
     },
     "https://parivesh.nic.in/assests/img/azadi-ka-amrit-mahotsav.svg": {
       "method": "GET",
@@ -192,10 +197,10 @@
       "status": 200,
       "content_type": "image/svg+xml"
     },
-    "https://parivesh.nic.in/assests/img/logo-f.png": {
+    "https://parivesh.nic.in/assests/img/Lifelogo.svg": {
       "method": "GET",
       "status": 200,
-      "content_type": "image/png"
+      "content_type": "image/svg+xml"
     },
     "https://parivesh.nic.in/assests/img/logo-new.svg": {
       "method": "GET",
@@ -207,22 +212,17 @@
       "status": 200,
       "content_type": "image/svg+xml"
     },
-    "https://parivesh.nic.in/assests/img/Lifelogo.svg": {
-      "method": "GET",
-      "status": 200,
-      "content_type": "image/svg+xml"
-    },
     "https://parivesh.nic.in/assests/img/stqc.png": {
       "method": "GET",
       "status": 200,
       "content_type": "image/png"
     },
-    "https://parivesh.nic.in/parivesh_api/trackYourProposal/getListOfSector": {
+    "https://parivesh.nic.in/parivesh_api/trackYourProposal/getListOfAllState": {
       "method": "GET",
       "status": 200,
       "content_type": "application/json"
     },
-    "https://parivesh.nic.in/parivesh_api/trackYourProposal/getListOfAllState": {
+    "https://parivesh.nic.in/parivesh_api/trackYourProposal/getListOfSector": {
       "method": "GET",
       "status": 200,
       "content_type": "application/json"
